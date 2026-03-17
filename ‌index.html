@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Contact Magdave Digital</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+background:#f4f4f4;
+padding:40px;
+}
+
+form{
+background:white;
+padding:25px;
+max-width:600px;
+margin:auto;
+border-radius:8px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+h2{
+text-align:center;
+margin-bottom:20px;
+}
+
+label{
+font-weight:bold;
+}
+
+input, select, textarea{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+border:1px solid #ccc;
+border-radius:4px;
+}
+
+.option-group{
+margin-bottom:15px;
+}
+
+.option-group input{
+width:auto;
+margin-right:5px;
+}
+
+button{
+background:#007BFF;
+color:white;
+padding:12px;
+border:none;
+width:100%;
+font-size:16px;
+border-radius:4px;
+cursor:pointer;
+}
+
+button:hover{
+background:#0056b3;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<form action="https://script.google.com/macros/s/AKfycbzjSr-D105z2mKM0UFj6JQ_QWx6hrBE4-TvCqriLIlJQXXVvcqE_FAHzzvLHKlF_u-byw/exec" method="POST">
+
+<h2>Contact Magdave Digital</h2>
+
+<label>Full Name</label>
+<input type="text" name="name" placeholder="Enter your full name" required>
+
+<label>Email Address</label>
+<input type="email" name="email" placeholder="Enter your email" required>
+
+<label>Phone Number</label>
+<input type="tel" name="phone" placeholder="Enter your phone number">
+
+<label>Country</label>
+<select name="country" required>
+<option value="">Select your country</option>
+<option value="Nigeria">Nigeria</option>
+<option value="United States">United States</option>
+<option value="United Kingdom">United Kingdom</option>
+<option value="Canada">Canada</option>
+<option value="India">India</option>
+</select>
+
+<label>Gender</label>
+
+<div class="option-group">
+<input type="radio" name="gender" value="Male"> Male
+<input type="radio" name="gender" value="Female"> Female
+<input type="radio" name="gender" value="Other"> Other
+</div>
+
+<label>Hobbies</label>
+
+<div class="option-group">
+<input type="checkbox" name="hobby[]" value="Reading"> Reading<br>
+<input type="checkbox" name="hobby[]" value="Music"> Music<br>
+<input type="checkbox" name="hobby[]" value="Sports"> Sports<br>
+<input type="checkbox" name="hobby[]" value="Travel"> Travel
+</div>
+
+<label>Message</label>
+<textarea name="message" rows="5" placeholder="Type your message here"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</body>
+</html>
